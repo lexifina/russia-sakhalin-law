@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:25:56Z",
+ "generated": "2026-11-29T06:19:34Z",
  "latest": {
   "pravo-sakhalin|russia/sakhalin/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 1375,
-    "current": 1374,
+    "current": 1375,
     "gone": 0,
-    "held": 1374,
-    "newest_in_repo": "2026-11-25",
-    "pending": 1,
-    "repo": 1374,
+    "held": 1375,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1375,
     "source_in_scope": 1375
    },
-   "check_id": "ru-pravo-sakhalin-20261128T060134Z",
-   "commits": {
-    "count": 2,
-    "from": "99b299de14e3f09a27c4e4f02777f44d19880947",
-    "to": "eba34a9db0bf089b370b8fd9933839b5a0b95d8b"
-   },
+   "check_id": "ru-pravo-sakhalin-20261129T055556Z",
+   "commits": null,
    "corpus": "russia/sakhalin/acts",
    "error": null,
-   "finished": "2026-11-28T06:02:24Z",
+   "finished": "2026-11-29T05:56:38Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region65: 1375 law-type documents listed (every page read); 1374 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region65: 1375 law-type documents listed (every page read); 1375 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "6500202611270002"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "6500202611270002"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1375 law-type documents in block region65; newest published 2026-11-27",
    "source": "pravo-sakhalin",
-   "started": "2026-11-28T06:01:34Z",
+   "started": "2026-11-29T05:55:56Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
