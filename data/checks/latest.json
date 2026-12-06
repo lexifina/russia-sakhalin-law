@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:36:00Z",
+ "generated": "2026-12-06T06:23:43Z",
  "latest": {
   "pravo-sakhalin|russia/sakhalin/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1375,
     "source_in_scope": 1375
    },
-   "check_id": "ru-pravo-sakhalin-20261205T061421Z",
+   "check_id": "ru-pravo-sakhalin-20261206T060350Z",
    "commits": null,
    "corpus": "russia/sakhalin/acts",
    "error": null,
-   "finished": "2026-12-05T06:15:35Z",
+   "finished": "2026-12-06T06:04:25Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region65: 1375 law-type documents listed (every page read); 1375 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1375 law-type documents in block region65; newest published 2026-11-27",
    "source": "pravo-sakhalin",
-   "started": "2026-12-05T06:14:21Z",
+   "started": "2026-12-06T06:03:50Z",
    "unexplained": 0,
    "update": {
     "parts": []
