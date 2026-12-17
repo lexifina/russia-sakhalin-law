@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T15:11:19Z",
+ "generated": "2026-12-17T15:12:54Z",
  "latest": {
   "pravo-sakhalin|russia/sakhalin/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-sakhalin-20261216T150534Z",
+   "check_id": "ru-pravo-sakhalin-20261217T150602Z",
    "commits": null,
    "corpus": "russia/sakhalin/acts",
    "error": "RuntimeError: russia-sakhalin-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-16T15:05:36Z",
+   "finished": "2026-12-17T15:06:05Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-sakhalin",
-   "started": "2026-12-16T15:05:34Z",
+   "started": "2026-12-17T15:06:02Z",
    "unexplained": 0,
    "verify": null
   }
