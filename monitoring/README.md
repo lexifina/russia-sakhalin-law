@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Sakhalin Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:50 UTC, Sakhalin Oblast: Official Internet Portal of Legal Information (region65): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:05 UTC, Sakhalin Oblast: Official Internet Portal of Legal Information (region65): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t150552z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t140556z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t130552z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t120553z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t110551z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t100551z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t090559z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:05](checks/2026-12.md#ru-pravo-sakhalin-20261221t080556z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:12](checks/2026-12.md#ru-pravo-sakhalin-20261221t051200z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:50](checks/2026-12.md#ru-pravo-sakhalin-20261220t165011z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:17](checks/2026-12.md#ru-pravo-sakhalin-20261220t121719z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:05](checks/2026-12.md#ru-pravo-sakhalin-20261220t090522z) | pravo-sakhalin | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
